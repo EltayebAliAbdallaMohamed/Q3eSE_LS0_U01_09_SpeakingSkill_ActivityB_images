@@ -1,0 +1,234 @@
+{
+  "title": "Q3eSE_LS0_U01_09_SpeakingSkill_ActivityB",
+  "sentences": [
+   
+    {
+      "speaker": "Tom:",
+      "keyWord": "sport",
+      "definition": "",
+      "english": "Carlos, what’s your favorite sport",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/Carlos, what’s your favorite sport.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/sports.webp"
+    },
+    {
+      "speaker": "Carlos:",
+      "keyWord": "soccer",
+      "definition": "",
+      "english": "Uh, it’s soccer.",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/Uh, it’s soccer.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/soccer.webp"
+    },
+    {
+      "speaker": "Carlos:",
+      "keyWord": "basketball",
+      "definition": "",
+      "english": "But I also like basketball.",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/But I also like basketball.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/basketball.webp"
+    },
+    {
+      "speaker": "Carlos:",
+      "keyWord": "What’s yours?",
+      "definition": "",
+      "english": "What’s yours?",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/What’s yours.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/yours.png"
+    },
+    {
+      "speaker": "Tom:",
+      "keyWord": "volleyball",
+      "definition": "",
+      "english": "Hmm. It’s probably volleyball.",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/Hmm It’s probably volleyball.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/volleyball.webp"
+    },
+    {
+      "speaker": "Tom:",
+      "keyWord": "beach",
+      "definition": "",
+      "english": "I play on the beach in the summer.",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/I play on the beach in the summer.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/beach.webp"
+    },
+    {
+      "speaker": "Carlos:",
+      "keyWord": "favorite",
+      "definition": "",
+      "english": "Where’s your favorite beach?",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/Where’s your favorite beach.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/favorite.webp"
+    },
+    {
+      "speaker": "Tom:",
+      "keyWord": "Let me see",
+      "definition": "",
+      "english": "Let me see.",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/Let me see.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/Let me see.png"
+    },
+    
+   
+    {
+      "speaker": "Tom:",
+      "keyWord": "beach",
+      "definition": "",
+      "english": "Miami has a really good beach.",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/Miami has a really good beach.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/beach.webp"
+    },
+     {
+      "speaker": "Carlos:",
+      "keyWord": "favorite",
+      "definition": "",
+      "english": "Well, what’s your favorite beach near here?",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/Well, what’s your favorite beach near here.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/favorite.webp"
+    },
+    
+     {
+      "speaker": "Tom:",
+      "keyWord": "favorite",
+      "definition": "",
+      "english": "Ocean Beach is my favorite.",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/Ocean Beach is my favorite.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/favorite.webp"
+    },
+    
+   
+    {
+      "speaker": "Tom:",
+      "keyWord": "beautiful",
+      "definition": "",
+      "english": "It’s beautiful.",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/It’s beautiful.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/beautiful.webp"
+    },
+    {
+      "speaker": "Tom:",
+      "keyWord": "beach",
+      "definition": "",
+      "english": "Do you know any beaches near here?",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/Do you know any beaches near here.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/beach.webp"
+    },
+    {
+      "speaker": "Carlos:",
+      "keyWord": "think",
+      "definition": "",
+      "english": "Let me think.",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/Let me think.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/think.webp"
+    },
+
+    {
+      "speaker": "Carlos:",
+      "keyWord": "like",
+      "definition": "",
+      "english": "Well, I like East Beach.",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/Well, I like East Beach.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/like.webp"
+    },
+    {
+      "speaker": "Carlos:",
+      "keyWord": "waves",
+      "definition": "",
+      "english": "It has really big waves.",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/It has really big waves.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/waves.webp"
+    },
+    {
+      "speaker": "Carlos:",
+      "keyWord": "surf",
+      "definition": "",
+      "english": "People surf there.",
+      "arabic": "",
+      "refer_to": "",
+      "back_to": "",
+      "audio": "assets/audio/People surf there.mp3",
+      "audioQuestion": "",
+      "answer": "",
+      "Image": "assets/images/surf2.jpg"
+    }
+
+ ]
+}
